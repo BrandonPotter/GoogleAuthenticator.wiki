@@ -2,7 +2,7 @@ Welcome to the GoogleAuthenticator wiki!
 
 ## Quickstart
 
-Generate a new setup code
+Generate a new setup code. Ideally you will have some method of generating a random secret key, such as a password generation library.
 
 ```csharp
 using Google.Authenticator;
