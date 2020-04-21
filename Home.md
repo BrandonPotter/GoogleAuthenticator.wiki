@@ -10,7 +10,7 @@ using Google.Authenticator;
 string key = Guid.NewGuid().ToString().Replace("-", "").Substring(0, 10);
 
 TwoFactorAuthenticator tfa = new TwoFactorAuthenticator();
-SetupCode setupInfo = tfa.GenerateSetupCode("Test Two Factor", "user@example.com", key, false, 300);
+SetupCode setupInfo = tfa.GenerateSetupCode("Test Two Factor", "user@example.com", key, false, 3);
 
 string qrCodeImageUrl = setupInfo.QrCodeSetupImageUrl;
 string manualEntrySetupCode = setupInfo.ManualEntryKey;
