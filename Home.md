@@ -15,7 +15,7 @@ SetupCode setupInfo = tfa.GenerateSetupCode("Test Two Factor", "user@example.com
 string qrCodeImageUrl = setupInfo.QrCodeSetupImageUrl;
 string manualEntrySetupCode = setupInfo.ManualEntryKey;
 
-imgQrCode.ImageUrl = "data:image/png;base64," + qrCodeImageUrl;
+imgQrCode.ImageUrl = qrCodeImageUrl;
 lblManualSetupCode.Text = manualEntrySetupCode;
 
 // verify
